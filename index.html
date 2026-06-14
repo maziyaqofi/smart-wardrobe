@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Wardrobe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>SMART WARDROBE</h1>
+
+    <section class="gauge-section">
+    <div class="gauge-wrapper">
+        <svg class="gauge-svg" viewBox="0 0 300 180">
+        <path
+            d="M 30 150 A 120 120 0 0 1 270 150"
+            stroke="#dce8ee"
+            stroke-width="18"
+            fill="none"
+            stroke-linecap="round"
+        />
+
+        <path
+            id="gaugeProgress"
+            d="M 30 150 A 120 120 0 0 1 270 150"
+            stroke="url(#gradient)"
+            stroke-width="18"
+            fill="none"
+            stroke-linecap="round"
+        />
+
+        <defs>
+            <linearGradient id="gradient">
+            <stop offset="0%" stop-color="#56e0d5"/>
+            <stop offset="100%" stop-color="#4d95ff"/>
+            </linearGradient>
+        </defs>
+
+        </svg>
+
+        <div class="gauge-center">
+        <p>TEMPERATURE</p>
+        <h2><span id="temperature">--</span>°C</h2>
+        </div>
+    </div>
+    </section>
+
+    <section class="status-row">
+      <div class="humidity-card">
+        <p>Humidity</p>
+        <h3><span id="humidity">--</span>%</h3>
+      </div>
+
+      <div class="status-card">
+        <p>Wardrobe Status</p>
+        <h3><span id="status">Loading...</span> <span id="statusIcon">⚠️</span></h3>
+      </div>
+    </section>
+
+    <section class="recommendation-card">
+      <p>Recommendation</p>
+      <h3 id="recommendation">Waiting for data...</h3>
+    </section>
+
+    <section class="history-section">
+      <h2>History</h2>
+
+      <div class="history-table">
+        <div class="history-row">
+          <span>Realtime Data</span>
+          <span>Now</span>
+          <span id="historyTemp">--°C</span>
+          <span id="historyHum">--%</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

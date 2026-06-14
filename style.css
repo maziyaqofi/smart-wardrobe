@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #f4f9ff;
+  display: flex;
+  justify-content: center;
+  color: #222;
+  font-family: 'Poppins', sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 48px 28px;
+}
+
+h1 {
+  text-align: center;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+/* Gauge */
+.gauge-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+}
+
+.gauge-svg {
+  width: 100%;
+}
+
+#gaugeProgress {
+  stroke-dasharray: 377;
+  stroke-dashoffset: 120;
+}
+
+.gauge-center {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.gauge-center p {
+  color: #4d95ff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.gauge-center h2 {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+/* Cards */
+.status-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.humidity-card,
+.status-card,
+.recommendation-card {
+  background: #5aa3f3;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(73, 154, 240, 0.25);
+}
+
+.humidity-card {
+  padding: 18px 14px;
+}
+
+.humidity-card p,
+.status-card p,
+.recommendation-card p {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.humidity-card h3 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 20px;
+  margin-top: 18px;
+}
+
+.status-card {
+  padding: 18px;
+}
+
+.status-card h3 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 18px;
+  margin-top: 18px;
+  line-height: 1.5;
+}
+
+.recommendation-card {
+  background: linear-gradient(180deg, #c7e4ff, #78baf8);
+  border: 1.5px solid #4a9bf4;
+  padding: 24px 18px;
+  text-align: center;
+  /* margin-bottom: 46px; */
+}
+
+.recommendation-card p {
+  color: #2d8bf1;
+  margin-bottom: 18px;
+}
+
+.recommendation-card h3 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* History */
+.history-section {
+  border-top: 1px solid #777;
+  padding-top: 24px;
+}
+
+.history-section h2 {
+  text-align: center;
+  color: #2d8bf1;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.history-table {
+  border-top: 1px solid #777;
+}
+
+.history-row {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.7fr 0.7fr;
+  padding: 12px 0;
+  border-bottom: 1px solid #777;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  body {
+    align-items: center;
+    padding: 40px;
+  }
+
+  .app {
+    max-width: 900px;
+    min-height: auto;
+    border-radius: 28px;
+    padding: 54px 70px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .status-row {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .humidity-card h3 {
+    font-size: 20px;
+  }
+
+  .status-card h3 {
+    font-size: 32px;
+  }
+
+}
