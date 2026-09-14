@@ -10,8 +10,8 @@
 #define YELLOW_LED 26
 #define RED_LED 27
 
-#define WIFI_SSID "Langit Langit"
-#define WIFI_PASSWORD "bismillahdulu"
+#define WIFI_SSID "Maziyaqofi"
+#define WIFI_PASSWORD "Okesiap28"
 
 #define API_KEY "AIzaSyAzOWIE4-5O_ruYuFIL9Zu7PuheDYWnuuA"
 #define DATABASE_URL "https://smart-wardrobe-iot-default-rtdb.asia-southeast1.firebasedatabase.app/"
